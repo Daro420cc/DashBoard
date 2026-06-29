@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.list1:hover{
+   background-color: rgba(94, 92, 92, 0.555);
+    border-radius: 14px;
+    width: 250px;
+    height: 50px;
+    transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list2:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+   background-color: rgba(94, 92, 92, 0.555);
+    transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list3:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+  background-color: rgba(94, 92, 92, 0.555);
+    transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list4:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+     background-color: rgba(94, 92, 92, 0.555);
+     transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list5:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+    background-color: rgba(94, 92, 92, 0.555);
+    transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list6:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+     background-color: rgba(94, 92, 92, 0.555);
+     transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list7:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+    background-color: rgba(94, 92, 92, 0.555);
+    transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list8:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+ background-color: rgba(94, 92, 92, 0.555);
+   transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}

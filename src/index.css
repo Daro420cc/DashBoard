@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.active{
+    margin-top: 10px;
+}
+.list1:hover{
+   background-color: rgba(94, 92, 92, 0.555);
+    border-radius: 14px;
+    width: 250px;
+    height: 50px;
+    transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list2:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+   background-color: rgba(94, 92, 92, 0.555);
+    transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list3:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+  background-color: rgba(94, 92, 92, 0.555);
+    transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list4:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+     background-color: rgba(94, 92, 92, 0.555);
+     transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list5:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+    background-color: rgba(94, 92, 92, 0.555);
+    transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list6:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+     background-color: rgba(94, 92, 92, 0.555);
+     transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list7:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+    background-color: rgba(94, 92, 92, 0.555);
+    transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+.list8:hover{
+    width: 250px;
+    height: 50px;
+    border-radius: 14px;
+ background-color: rgba(94, 92, 92, 0.555);
+   transform: translateX(10px);
+    transition: all 0.3s ease-in-out;
+}
+#input::placeholder{
+    color:#717177 ;
+}
+#input:focus{
+    border-color: yellow;
+}
+#icn-bell {
+  color: rgb(166, 165, 165);
+  transition: color 0.2s ease; /* Makes the color swap smooth */
+}
+
+/* When the BUTTON is hovered, target the icon inside it and turn it white */
+.notification:hover #icn-bell{
+  color: #ffffff;
+}
+#num{
+    color: rgb(166, 165, 165);
+  transition: color 0.2s ease;
+}
+.notification:hover #num {
+  color: #ffffff;
+}
+.ic{
+    color: rgb(166, 165, 165);
+}
+.ic:hover{
+    color: #ffffff;
+}
+.total-student:hover{
+    transform: translateY(-10px);
+    transition: all 0.3s ease-in-out;
+}
+.active-teacher:hover{
+    transform: translateY(-10px);
+    transition: all 0.3s ease-in-out;
+}
+.today-attendent:hover{
+    transform: translateY(-10px);
+    transition: all 0.3s ease-in-out;
+}
+.avg-grade:hover{
+    transform: translateY(-10px);
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-underline .nav-link:hover {
+    color: #FFC107;              /* Text color on hover */
+    border-bottom-color: #FFC107; /* Underline color */
+}
+.table-header th{
+    background-color: black;
+    color: #ffffff;
+}
+.table-container{
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #686969;
+}
